@@ -1,0 +1,13 @@
+doctype html
+html
+  head
+    title Теми
+    link(rel="icon" href="/favicon.ico")
+    style.
+      body { font-family: Arial; padding: 50px; background: #{theme === 'dark' ? '#333' : '#f0f0f0'}; color: #{theme === 'dark' ? '#fff' : '#000'} }
+      button { margin: 5px; padding: 10px; }
+  body
+    h1 Тема: #{theme}
+    form(action="/theme" method="POST")
+      button(name="theme" value="light") Світла
+      button(name="theme" value="dark") Темна
